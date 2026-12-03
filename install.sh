@@ -190,6 +190,6 @@ panel_main() {
   exec 9>&-
 }
 
-if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+if [[ "${BASH_SOURCE[0]:-$0}" == "$0" ]]; then
   panel_main "$@"
 fi
